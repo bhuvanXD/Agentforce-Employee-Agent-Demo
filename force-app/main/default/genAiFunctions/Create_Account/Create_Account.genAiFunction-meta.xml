@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Provides a way for the user to create account records.</description>
+    <invocationTarget>Agentforce_Create_Account</invocationTarget>
+    <invocationTargetType>flow</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+    <masterLabel>Create Account</masterLabel>
+    <progressIndicatorMessage>creating account...</progressIndicatorMessage>
+</GenAiFunction>

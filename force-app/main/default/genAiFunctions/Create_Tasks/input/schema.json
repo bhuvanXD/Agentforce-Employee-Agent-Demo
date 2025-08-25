@@ -1,0 +1,20 @@
+{
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "inputRelatedId" : {
+      "title" : "inputRelatedId",
+      "description" : "Get this id from the record which the user is currently viewing.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "inputTaskSubject" : {
+      "title" : "inputTaskSubject",
+      "description" : "Task subject will be given by the user.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

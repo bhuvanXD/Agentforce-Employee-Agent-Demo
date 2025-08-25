@@ -1,0 +1,27 @@
+{
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "inputAccountId" : {
+      "title" : "inputAccountId",
+      "description" : "The record ID of the account this opportunity is associated with. This needs to be a valid, salesforce record ID and not the name of an account.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "inputCloseDate" : {
+      "title" : "inputCloseDate",
+      "description" : "This is the 'close date' for the opportunity, take this input from the user.",
+      "lightning:type" : "lightning__dateType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "inputName" : {
+      "title" : "inputName",
+      "description" : "This is the 'name' for the opportunity, take this input from the user.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

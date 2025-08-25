@@ -1,0 +1,34 @@
+{
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "inputOppName" : {
+      "title" : "inputOppName",
+      "description" : "This is the opportunity name for finding the opportunity.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "inputProductId" : {
+      "title" : "inputProductId",
+      "description" : "This is the product id that will be added to the opportunity. Never ask this id from the user.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "inputProductQuantity" : {
+      "title" : "inputProductQuantity",
+      "description" : "Quantity of products to be added to the opportunity. Take this input from the user.",
+      "lightning:type" : "lightning__numberType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "inputTotalPrice" : {
+      "title" : "inputTotalPrice",
+      "description" : "Total price of the products that are being added. Take this input from the user.",
+      "lightning:type" : "lightning__currencyType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

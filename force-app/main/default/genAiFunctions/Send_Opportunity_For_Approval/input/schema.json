@@ -1,0 +1,27 @@
+{
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "recordId" : {
+      "title" : "recordId",
+      "description" : "This is the opportunity record id. Fetch the opportunity id of the opportunity record that the user is currently viewing using standard agent actions.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "submissionComments" : {
+      "title" : "submissionComments",
+      "description" : "Take this input from the user.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "submitter" : {
+      "title" : "submitter",
+      "description" : "This is the user id of the user who is submitting the opportunity record for approval. Fetch this using the standard actions of agentforce.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}
